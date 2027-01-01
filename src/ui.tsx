@@ -9,13 +9,14 @@ export function PageHeading({ tag, title, children }: { tag: string; title: stri
   return <div className="page-heading"><span className="eyebrow">{tag}</span><h1>{title}</h1><p>{children}</p></div>
 }
 
-export function Empty({ title, text, to, action, children }: {
-  title: string; text: string; to?: string; action?: string; children?: ReactNode
+export function Empty({ title, text, to, action, children, headingLevel = 1 }: {
+  title: string; text: string; to?: string; action?: string; children?: ReactNode; headingLevel?: 1 | 2
 }) {
+  const Heading = headingLevel === 1 ? 'h1' : 'h2'
   return (
     <section className="empty panel">
       <span className="tile-icon"><GitFork size={21} aria-hidden="true" /></span>
-      <h1>{title}</h1><p>{text}</p>
+      <Heading>{title}</Heading><p>{text}</p>
       {to && <Link className="button primary" to={to}>{action}<ArrowRight size={17} aria-hidden="true" /></Link>}
       {children}
     </section>

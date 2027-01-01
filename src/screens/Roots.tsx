@@ -40,7 +40,7 @@ export function RootList({ progress }: { progress: Progress }) {
     <p className="results" role="status">{filtered.length} kök bulundu</p>
     {filtered.length
       ? <div className="roots-grid">{filtered.map((root) => <RootCard key={root.id} root={root} progress={progress} />)}</div>
-      : <Empty title="Sonuç bulunamadı" text="Başka bir kök, kelime ya da Türkçe anlam deneyebilirsin.">
+      : <Empty title="Sonuç bulunamadı" text="Başka bir kök, kelime ya da Türkçe anlam deneyebilirsin." headingLevel={2}>
         <button className="button secondary" type="button" onClick={() => setQuery('')}>Aramayı temizle</button>
       </Empty>}
   </>

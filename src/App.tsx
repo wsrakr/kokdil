@@ -33,9 +33,7 @@ export default function App() {
   }, [theme])
 
   useEffect(() => {
-    if (main.current?.contains(document.activeElement) || document.activeElement === document.body) {
-      main.current?.focus()
-    }
+    main.current?.focus()
   }, [pathname])
 
   return (

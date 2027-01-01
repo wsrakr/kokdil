@@ -23,7 +23,7 @@ describe('KökDil ekranları', () => {
     expect(screen.getByRole('status')).toHaveTextContent('1 kök bulundu')
     fireEvent.click(screen.getByRole('link', { name: /spect bakmak/i }))
     expect(screen.getByRole('heading', { name: 'spect · bakmak' })).toBeVisible()
-    const inspect = screen.getByRole('heading', { name: 'inspect', exact: true }).closest('li')!
+    const inspect = screen.getByRole('heading', { name: 'inspect' }).closest('li')!
     fireEvent.click(within(inspect).getByRole('button', { name: 'in Ön ek' }))
     expect(within(inspect).getByText(/— içine/)).toBeVisible()
   })

@@ -20,6 +20,8 @@ export function Quiz({ progress, update }: { progress: Progress; update: ReturnT
   const [score, setScore] = useState(0)
   const question = questions[index]
   const rootOnly = questions.every(({ type }) => type === 'root')
+  const result = useRef<HTMLDivElement>(null)
+  useEffect(() => { if (!question) result.current?.focus() }, [question])
 
   function restart() {
     setQuestions(buildQuiz(roots, seen))
@@ -40,9 +42,9 @@ export function Quiz({ progress, update }: { progress: Progress; update: ReturnT
     {question
       ? <QuizCard key={index} question={question} index={index} total={questions.length} onAnswer={grade}
           onNext={() => setIndex((current) => current + 1)} />
-      : <Empty title={`${score} / ${questions.length} doğru`} text="Quiz tamamlandı. Yeni bir soru setiyle tekrar deneyebilirsin.">
+      : <div tabIndex={-1} ref={result} aria-label="Quiz sonucu"><Empty title={`${score} / ${questions.length} doğru`} text="Quiz tamamlandı. Yeni bir soru setiyle tekrar deneyebilirsin." headingLevel={2}>
           <button className="button primary" type="button" onClick={restart}><RotateCcw size={18} aria-hidden="true" /> Yeni quiz</button>
-        </Empty>}
+        </Empty></div>}
   </>
 }
 
