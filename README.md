@@ -7,7 +7,7 @@ KökDil, Türkçe konuşanların İngilizce kelimeleri Latince ve Yunanca kökle
 ## Özellikler
 
 - **Ana sayfa:** Vadesi gelmiş tekrarlar, günlük seri ve en az bir kez yanıtlanan kelimelerin oranı.
-- **Kök kütüphanesi:** 30 kök ailesi, 153 kelime, Türkçe ve İngilizce arama, etiketli ve tıklanabilir parçalar, örnek cümleler ve tarayıcı destekliyorsa telaffuz.
+- **Kök kütüphanesi:** 71 kök ailesi, 400 kelime, Türkçe ve İngilizce arama, etiketli ve tıklanabilir parçalar, örnek cümleler ve tarayıcı destekliyorsa telaffuz.
 - **Çalış:** Önce kelime ve parçalar, ardından anlam ve örnekler. Yeni kart 1. kutudan başlar. Doğru yanıtta bir üst kutuya çıkar, yanlış yanıtta 1. kutuya döner. Kutuların tekrar aralıkları **1, 2, 4, 8 ve 16 gün**. Vadesi gelen kartlar önce gösterilir. Günde en çok 10 yeni kart açılır ve kota, kart ilk gösterildiğinde düşer. Gün sınırı cihazın yerel takvimine göre belirlenir.
 - **Quiz:** Kök anlamı, parçalardan anlam çıkarma ve Türkçe anlama uyan kelimeyi seçme. Kelime soruları, yeterli sayıda kelime Çalış ekranında görüldükten sonra quiz’e eklenir. Yanlış yanıttan sonra parçalı açıklama gösterilir. Quiz yanıtları günlük seriye katkıda bulunur; kart kutularını değiştirmez.
 - **Ayarlar:** Açık/koyu tema, JSON yedeği alma ve geri yükleme, onaylı ilerleme sıfırlama. İlerleme ve tema `localStorage` içinde kalır. Hesap, sunucu, veritabanı veya API anahtarı gerekmez.
@@ -42,6 +42,8 @@ React Router `HashRouter` kullanır. Örneğin `/#/kokler/spect` adresindeki `#/
 5. `npm run test` çalıştır. Testler alanları, tekrarları, parça birleşimini ve kayıt sayılarını denetler; **etimolojiyi doğrulamaz**.
 
 Parçalama, bugünkü İngilizce yazımı üzerinden hazırlanmış bir öğrenme yardımıdır. Örneğin *benefit* sözcüğünde görülen `fit`, modern İngilizce *fit* fiiliyle ilgili değildir. *Spectacle* ve *pedestrian* gibi örneklerde son parça birden fazla tarihsel unsurun İngilizce yazımdaki karşılığını birlikte gösterir. Kaynak örnekleri: [benefit](https://www.etymonline.com/word/benefit), [spectacle](https://www.etymonline.com/word/spectacle), [pedestrian](https://www.etymonline.com/word/pedestrian), [manumit](https://www.etymonline.com/word/manumit), [senescence](https://www.etymonline.com/word/senescence).
+
+Yeni ailelerin araştırmasında Peter Smith’in [Latince](https://human.libretexts.org/Bookshelves/Languages/Book%3A_Greek_and_Latin_Roots%3A_Part_I_-_Latin_(Smith)) ve [Yunanca](https://human.libretexts.org/Bookshelves/Languages/Book%3A_Greek_and_Latin_Roots%3A_Part_II_-_Greek_(Smith)) kök kitapları ile Online Etymology Dictionary kullanıldı. Yazımı veya bugünkü anlamı yanıltıcı olabilen kayıtlardan bazıları: [accept](https://www.etymonline.com/word/accept), [proceed](https://www.etymonline.com/word/proceed), [equator](https://www.etymonline.com/word/equator), [photogenic](https://www.etymonline.com/word/photogenic), [empathy](https://www.etymonline.com/word/empathy) ve [monopoly](https://www.etymonline.com/word/monopoly). Örneğin *monopoly* içindeki `poly`, *polygon* içindeki «çok» anlamındaki `poly` ile aynı kökten gelmez.
 
 ## GitHub Pages yayını
 

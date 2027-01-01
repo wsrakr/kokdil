@@ -2,9 +2,9 @@ import { describe, expect, it } from 'vitest'
 import { roots, words } from './roots'
 
 describe('Kök ve kelime sözlüğü', () => {
-  it('en az 30 farklı kök ve 150 farklı kelime içerir', () => {
-    expect(roots.length).toBeGreaterThanOrEqual(30)
-    expect(words.length).toBeGreaterThanOrEqual(150)
+  it('en az 71 farklı kök ailesi ve 400 farklı kelime içerir', () => {
+    expect(roots.length).toBeGreaterThanOrEqual(71)
+    expect(words.length).toBeGreaterThanOrEqual(400)
     expect(new Set(roots.map(({ id }) => id)).size).toBe(roots.length)
     expect(new Set(words.map(({ word }) => word.toLowerCase())).size).toBe(words.length)
   })
