@@ -1,0 +1,3379 @@
+[
+  {
+    "id": "spect",
+    "root": "spect",
+    "origin": "Latince: specere, spectare",
+    "meaningTr": "bakmak",
+    "words": [
+      {
+        "word": "inspect",
+        "parts": [
+          {
+            "text": "in",
+            "type": "prefix",
+            "meaningTr": "içine"
+          },
+          {
+            "text": "spect",
+            "type": "root",
+            "meaningTr": "bakmak"
+          }
+        ],
+        "meaningTr": "incelemek, denetlemek",
+        "hintTr": "İçine bakmak → incelemek.",
+        "example": "Inspect the bike before riding.",
+        "exampleTr": "Bisiklete binmeden önce onu kontrol et."
+      },
+      {
+        "word": "retrospect",
+        "parts": [
+          {
+            "text": "retro",
+            "type": "prefix",
+            "meaningTr": "geriye"
+          },
+          {
+            "text": "spect",
+            "type": "root",
+            "meaningTr": "bakmak"
+          }
+        ],
+        "meaningTr": "geçmişe bakış",
+        "hintTr": "Geriye bakmak → geçmişi değerlendirmek.",
+        "example": "In retrospect, we made the right choice.",
+        "exampleTr": "Geriye dönüp bakınca doğru kararı vermişiz."
+      },
+      {
+        "word": "prospect",
+        "parts": [
+          {
+            "text": "pro",
+            "type": "prefix",
+            "meaningTr": "ileriye"
+          },
+          {
+            "text": "spect",
+            "type": "root",
+            "meaningTr": "bakmak"
+          }
+        ],
+        "meaningTr": "olasılık, beklenti",
+        "hintTr": "İleriye bakma fikri, gelecekte gerçekleşebilecek bir şeye işaret eder.",
+        "example": "The prospect of snow excited the kids.",
+        "exampleTr": "Kar yağma ihtimali çocukları heyecanlandırdı."
+      },
+      {
+        "word": "spectator",
+        "parts": [
+          {
+            "text": "spect",
+            "type": "root",
+            "meaningTr": "bakmak"
+          },
+          {
+            "text": "ator",
+            "type": "suffix",
+            "meaningTr": "eylemi yapan kişi"
+          }
+        ],
+        "meaningTr": "seyirci",
+        "hintTr": "Bakan kişi → seyirci.",
+        "example": "One spectator cheered loudly.",
+        "exampleTr": "Bir seyirci yüksek sesle tezahürat yaptı."
+      },
+      {
+        "word": "spectacle",
+        "parts": [
+          {
+            "text": "spect",
+            "type": "root",
+            "meaningTr": "bakmak"
+          },
+          {
+            "text": "acle",
+            "type": "suffix",
+            "meaningTr": "seyredilen şey"
+          }
+        ],
+        "meaningTr": "gösteri, görülmeye değer manzara",
+        "hintTr": "Seyredilen şey → göz alıcı gösteri.",
+        "example": "The fireworks were a spectacle.",
+        "exampleTr": "Havai fişekler görülmeye değerdi."
+      },
+      {
+        "word": "inspectable",
+        "parts": [
+          {
+            "text": "in",
+            "type": "prefix",
+            "meaningTr": "i?ine"
+          },
+          {
+            "text": "spect",
+            "type": "root",
+            "meaningTr": "bakmak"
+          },
+          {
+            "text": "able",
+            "type": "suffix",
+            "meaningTr": "yap?labilir"
+          }
+        ],
+        "meaningTr": "denetlenebilir",
+        "hintTr": "Inspect (denetlemek) + -able (yap?labilir) ? denetlenebilir.",
+        "example": "The pipes must remain inspectable.",
+        "exampleTr": "Borular denetlenebilir durumda kalmal?."
+      }
+    ]
+  },
+  {
+    "id": "port",
+    "root": "port",
+    "origin": "Latince: portare",
+    "meaningTr": "taşımak",
+    "words": [
+      {
+        "word": "import",
+        "parts": [
+          {
+            "text": "im",
+            "type": "prefix",
+            "meaningTr": "içeri"
+          },
+          {
+            "text": "port",
+            "type": "root",
+            "meaningTr": "taşımak"
+          }
+        ],
+        "meaningTr": "ithal etmek",
+        "hintTr": "İçeri taşımak → başka ülkeden mal getirmek.",
+        "example": "They import coffee from Brazil.",
+        "exampleTr": "Brezilya'dan kahve ithal ediyorlar."
+      },
+      {
+        "word": "export",
+        "parts": [
+          {
+            "text": "ex",
+            "type": "prefix",
+            "meaningTr": "dışarı"
+          },
+          {
+            "text": "port",
+            "type": "root",
+            "meaningTr": "taşımak"
+          }
+        ],
+        "meaningTr": "ihraç etmek",
+        "hintTr": "Dışarı taşımak → başka ülkeye mal satmak.",
+        "example": "They export olive oil.",
+        "exampleTr": "Zeytinyağı ihraç ediyorlar."
+      },
+      {
+        "word": "transport",
+        "parts": [
+          {
+            "text": "trans",
+            "type": "prefix",
+            "meaningTr": "bir yerden ötekine"
+          },
+          {
+            "text": "port",
+            "type": "root",
+            "meaningTr": "taşımak"
+          }
+        ],
+        "meaningTr": "nakletmek",
+        "hintTr": "Bir yerden ötekine taşımak → nakletmek.",
+        "example": "Trucks transport the fruit.",
+        "exampleTr": "Meyveleri kamyonlar taşıyor."
+      },
+      {
+        "word": "portable",
+        "parts": [
+          {
+            "text": "port",
+            "type": "root",
+            "meaningTr": "taşımak"
+          },
+          {
+            "text": "able",
+            "type": "suffix",
+            "meaningTr": "yapılabilir"
+          }
+        ],
+        "meaningTr": "taşınabilir",
+        "hintTr": "Taşınabilen → taşınabilir.",
+        "example": "We bought a portable lamp.",
+        "exampleTr": "Taşınabilir bir lamba aldık."
+      },
+      {
+        "word": "deport",
+        "parts": [
+          {
+            "text": "de",
+            "type": "prefix",
+            "meaningTr": "uzaklaştırma"
+          },
+          {
+            "text": "port",
+            "type": "root",
+            "meaningTr": "taşımak"
+          }
+        ],
+        "meaningTr": "sınır dışı etmek",
+        "hintTr": "Uzağa götürmek → bir ülkeden resmî kararla çıkarmak.",
+        "example": "The court blocked the plan to deport him.",
+        "exampleTr": "Mahkeme onun sınır dışı edilmesi planını engelledi."
+      },
+      {
+        "word": "exporter",
+        "parts": [
+          {
+            "text": "ex",
+            "type": "prefix",
+            "meaningTr": "d??ar?"
+          },
+          {
+            "text": "port",
+            "type": "root",
+            "meaningTr": "ta??mak"
+          },
+          {
+            "text": "er",
+            "type": "suffix",
+            "meaningTr": "eylemi yapan ki?i veya kurulu?"
+          }
+        ],
+        "meaningTr": "ihracat??",
+        "hintTr": "Export (ihra? etmek) + -er (yapan) ? ihracat??.",
+        "example": "The firm is a major exporter of tea.",
+        "exampleTr": "?irket b?y?k bir ?ay ihracat??s?."
+      }
+    ]
+  },
+  {
+    "id": "scrib-script",
+    "root": "scrib / script",
+    "origin": "Latince: scribere, scriptus",
+    "meaningTr": "yazmak",
+    "words": [
+      {
+        "word": "describe",
+        "parts": [
+          {
+            "text": "de",
+            "type": "prefix",
+            "meaningTr": "ayrıntısıyla"
+          },
+          {
+            "text": "scrib",
+            "type": "root",
+            "meaningTr": "yazmak"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "betimlemek, anlatmak",
+        "hintTr": "Yazıyla anlatma fikri konuşarak tarif etmeyi de kapsar.",
+        "example": "Can you describe the room?",
+        "exampleTr": "Odayı tarif edebilir misin?"
+      },
+      {
+        "word": "prescribe",
+        "parts": [
+          {
+            "text": "pre",
+            "type": "prefix",
+            "meaningTr": "önceden"
+          },
+          {
+            "text": "scrib",
+            "type": "root",
+            "meaningTr": "yazmak"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "reçete etmek",
+        "hintTr": "Önceden yazılı olarak belirtmek → tedaviyi reçete etmek.",
+        "example": "The doctor may prescribe antibiotics.",
+        "exampleTr": "Doktor antibiyotik yazabilir."
+      },
+      {
+        "word": "inscribe",
+        "parts": [
+          {
+            "text": "in",
+            "type": "prefix",
+            "meaningTr": "üzerine"
+          },
+          {
+            "text": "scrib",
+            "type": "root",
+            "meaningTr": "yazmak"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "üzerine yazmak, kazımak",
+        "hintTr": "Bir yüzeyin üzerine yazmak → kazımak.",
+        "example": "They will inscribe her name on the stone.",
+        "exampleTr": "Adını taşa kazıyacaklar."
+      },
+      {
+        "word": "script",
+        "parts": [
+          {
+            "text": "script",
+            "type": "root",
+            "meaningTr": "yazmak"
+          }
+        ],
+        "meaningTr": "senaryo, yazılı metin",
+        "hintTr": "Yazıya geçirilmiş şey → yazılı metin.",
+        "example": "She read the script aloud.",
+        "exampleTr": "Senaryoyu sesli okudu."
+      },
+      {
+        "word": "postscript",
+        "parts": [
+          {
+            "text": "post",
+            "type": "prefix",
+            "meaningTr": "sonra"
+          },
+          {
+            "text": "script",
+            "type": "root",
+            "meaningTr": "yazmak"
+          }
+        ],
+        "meaningTr": "mektup sonuna eklenen not",
+        "hintTr": "Sonra yazılan → mektubun sonundaki ek not.",
+        "example": "He added a postscript to the letter.",
+        "exampleTr": "Mektubun sonuna bir not ekledi."
+      }
+    ]
+  },
+  {
+    "id": "dict",
+    "root": "dict",
+    "origin": "Latince: dicere, dictus",
+    "meaningTr": "söylemek",
+    "words": [
+      {
+        "word": "predict",
+        "parts": [
+          {
+            "text": "pre",
+            "type": "prefix",
+            "meaningTr": "önceden"
+          },
+          {
+            "text": "dict",
+            "type": "root",
+            "meaningTr": "söylemek"
+          }
+        ],
+        "meaningTr": "öngörmek",
+        "hintTr": "Önceden söylemek → öngörmek.",
+        "example": "Can we predict the result?",
+        "exampleTr": "Sonucu öngörebilir miyiz?"
+      },
+      {
+        "word": "contradict",
+        "parts": [
+          {
+            "text": "contra",
+            "type": "prefix",
+            "meaningTr": "karşı"
+          },
+          {
+            "text": "dict",
+            "type": "root",
+            "meaningTr": "söylemek"
+          }
+        ],
+        "meaningTr": "çelişmek, tersini söylemek",
+        "hintTr": "Karşıtını söylemek → çelişmek.",
+        "example": "The two reports contradict each other.",
+        "exampleTr": "İki rapor birbiriyle çelişiyor."
+      },
+      {
+        "word": "dictate",
+        "parts": [
+          {
+            "text": "dict",
+            "type": "root",
+            "meaningTr": "söylemek"
+          },
+          {
+            "text": "ate",
+            "type": "suffix",
+            "meaningTr": "eylem yapma"
+          }
+        ],
+        "meaningTr": "dikte etmek",
+        "hintTr": "Yazılması için söylemek → dikte etmek.",
+        "example": "She will dictate a short note.",
+        "exampleTr": "Kısa bir notu dikte edecek."
+      },
+      {
+        "word": "diction",
+        "parts": [
+          {
+            "text": "dict",
+            "type": "root",
+            "meaningTr": "söylemek"
+          },
+          {
+            "text": "ion",
+            "type": "suffix",
+            "meaningTr": "biçim, durum"
+          }
+        ],
+        "meaningTr": "söyleyiş, diksiyon",
+        "hintTr": "Söyleme biçimi → diksiyon.",
+        "example": "His diction is clear.",
+        "exampleTr": "Söyleyişi anlaşılır."
+      },
+      {
+        "word": "dictionary",
+        "parts": [
+          {
+            "text": "dict",
+            "type": "root",
+            "meaningTr": "söylemek"
+          },
+          {
+            "text": "ion",
+            "type": "suffix",
+            "meaningTr": "eylem, sonu?"
+          },
+          {
+            "text": "ary",
+            "type": "suffix",
+            "meaningTr": "derleme"
+          }
+        ],
+        "meaningTr": "sözlük",
+        "hintTr": "Sözcüklerin derlendiği başvuru kaynağı → sözlük.",
+        "example": "Look it up in the dictionary.",
+        "exampleTr": "Sözlükten bak."
+      }
+    ]
+  },
+  {
+    "id": "struct",
+    "root": "struct",
+    "origin": "Latince: struere, structus",
+    "meaningTr": "inşa etmek, düzenlemek",
+    "words": [
+      {
+        "word": "construct",
+        "parts": [
+          {
+            "text": "con",
+            "type": "prefix",
+            "meaningTr": "bir araya"
+          },
+          {
+            "text": "struct",
+            "type": "root",
+            "meaningTr": "inşa etmek, düzenlemek"
+          }
+        ],
+        "meaningTr": "inşa etmek",
+        "hintTr": "Parçaları bir araya getirip kurmak → inşa etmek.",
+        "example": "They will construct a bridge.",
+        "exampleTr": "Bir köprü inşa edecekler."
+      },
+      {
+        "word": "reconstruct",
+        "parts": [
+          {
+            "text": "re",
+            "type": "prefix",
+            "meaningTr": "yeniden"
+          },
+          {
+            "text": "con",
+            "type": "prefix",
+            "meaningTr": "bir araya"
+          },
+          {
+            "text": "struct",
+            "type": "root",
+            "meaningTr": "inşa etmek, düzenlemek"
+          }
+        ],
+        "meaningTr": "yeniden oluşturmak",
+        "hintTr": "Parçaları yeniden bir araya getirmek → yeniden oluşturmak.",
+        "example": "Can we reconstruct the scene?",
+        "exampleTr": "Olayı yeniden canlandırabilir miyiz?"
+      },
+      {
+        "word": "deconstruct",
+        "parts": [
+          {
+            "text": "de",
+            "type": "prefix",
+            "meaningTr": "ayırma"
+          },
+          {
+            "text": "con",
+            "type": "prefix",
+            "meaningTr": "bir araya"
+          },
+          {
+            "text": "struct",
+            "type": "root",
+            "meaningTr": "inşa etmek, düzenlemek"
+          }
+        ],
+        "meaningTr": "yapısını çözümlemek",
+        "hintTr": "Kurulanı parçalara ayırmak → yapısını incelemek.",
+        "example": "The class will deconstruct the poem.",
+        "exampleTr": "Sınıf şiirin yapısını çözümleyecek."
+      },
+      {
+        "word": "obstruct",
+        "parts": [
+          {
+            "text": "ob",
+            "type": "prefix",
+            "meaningTr": "karşısına"
+          },
+          {
+            "text": "struct",
+            "type": "root",
+            "meaningTr": "inşa etmek, düzenlemek"
+          }
+        ],
+        "meaningTr": "engellemek, tıkamak",
+        "hintTr": "Karşısına bir yapı koymak → yolu kapatmak.",
+        "example": "Do not obstruct the exit.",
+        "exampleTr": "Çıkışı kapatma."
+      },
+      {
+        "word": "structure",
+        "parts": [
+          {
+            "text": "struct",
+            "type": "root",
+            "meaningTr": "inşa etmek, düzenlemek"
+          },
+          {
+            "text": "ure",
+            "type": "suffix",
+            "meaningTr": "sonuç, oluşum"
+          }
+        ],
+        "meaningTr": "yapı",
+        "hintTr": "Kurulan düzen veya oluşum → yapı.",
+        "example": "The wooden structure is stable.",
+        "exampleTr": "Ahşap yapı sağlam."
+      }
+    ]
+  },
+  {
+    "id": "tract",
+    "root": "tract",
+    "origin": "Latince: trahere, tractus",
+    "meaningTr": "çekmek",
+    "words": [
+      {
+        "word": "attract",
+        "parts": [
+          {
+            "text": "at",
+            "type": "prefix",
+            "meaningTr": "doğru, yönüne"
+          },
+          {
+            "text": "tract",
+            "type": "root",
+            "meaningTr": "çekmek"
+          }
+        ],
+        "meaningTr": "çekmek, cezbetmek",
+        "hintTr": "Kendine doğru çekmek → cezbetmek.",
+        "example": "Flowers attract bees.",
+        "exampleTr": "Çiçekler arıları çeker."
+      },
+      {
+        "word": "extract",
+        "parts": [
+          {
+            "text": "ex",
+            "type": "prefix",
+            "meaningTr": "dışarı"
+          },
+          {
+            "text": "tract",
+            "type": "root",
+            "meaningTr": "çekmek"
+          }
+        ],
+        "meaningTr": "çıkarmak, özütlemek",
+        "hintTr": "Dışarı çekmek → çıkarmak.",
+        "example": "They extract oil from seeds.",
+        "exampleTr": "Tohumlardan yağ çıkarıyorlar."
+      },
+      {
+        "word": "distract",
+        "parts": [
+          {
+            "text": "dis",
+            "type": "prefix",
+            "meaningTr": "başka yöne"
+          },
+          {
+            "text": "tract",
+            "type": "root",
+            "meaningTr": "çekmek"
+          }
+        ],
+        "meaningTr": "dikkatini dağıtmak",
+        "hintTr": "Dikkati başka yöne çekmek → dikkatini dağıtmak.",
+        "example": "Noise can distract readers.",
+        "exampleTr": "Gürültü okurun dikkatini dağıtabilir."
+      },
+      {
+        "word": "retract",
+        "parts": [
+          {
+            "text": "re",
+            "type": "prefix",
+            "meaningTr": "geri"
+          },
+          {
+            "text": "tract",
+            "type": "root",
+            "meaningTr": "çekmek"
+          }
+        ],
+        "meaningTr": "geri çekmek",
+        "hintTr": "Geriye çekmek → bir söz veya iddiayı geri almak.",
+        "example": "The newspaper had to retract the claim.",
+        "exampleTr": "Gazete iddiayı geri çekmek zorunda kaldı."
+      },
+      {
+        "word": "subtract",
+        "parts": [
+          {
+            "text": "sub",
+            "type": "prefix",
+            "meaningTr": "alttan, eksilterek"
+          },
+          {
+            "text": "tract",
+            "type": "root",
+            "meaningTr": "çekmek"
+          }
+        ],
+        "meaningTr": "çıkarmak, eksiltmek",
+        "hintTr": "Bir miktarı çekip almak → çıkarma işlemi yapmak.",
+        "example": "Subtract five from twelve.",
+        "exampleTr": "On ikiden beş çıkar."
+      }
+    ]
+  },
+  {
+    "id": "ject",
+    "root": "ject",
+    "origin": "Latince: iacere, iectus",
+    "meaningTr": "atmak",
+    "words": [
+      {
+        "word": "eject",
+        "parts": [
+          {
+            "text": "e",
+            "type": "prefix",
+            "meaningTr": "dışarı"
+          },
+          {
+            "text": "ject",
+            "type": "root",
+            "meaningTr": "atmak"
+          }
+        ],
+        "meaningTr": "dışarı atmak, çıkarmak",
+        "hintTr": "Dışarı atmak → çıkarmak.",
+        "example": "Press the button to eject the disc.",
+        "exampleTr": "Diski çıkarmak için düğmeye bas."
+      },
+      {
+        "word": "inject",
+        "parts": [
+          {
+            "text": "in",
+            "type": "prefix",
+            "meaningTr": "içeri"
+          },
+          {
+            "text": "ject",
+            "type": "root",
+            "meaningTr": "atmak"
+          }
+        ],
+        "meaningTr": "enjekte etmek",
+        "hintTr": "İçeri vermek → enjekte etmek.",
+        "example": "The nurse will inject the medicine.",
+        "exampleTr": "Hemşire ilacı enjekte edecek."
+      },
+      {
+        "word": "reject",
+        "parts": [
+          {
+            "text": "re",
+            "type": "prefix",
+            "meaningTr": "geri"
+          },
+          {
+            "text": "ject",
+            "type": "root",
+            "meaningTr": "atmak"
+          }
+        ],
+        "meaningTr": "reddetmek",
+        "hintTr": "Geri atmak → kabul etmemek.",
+        "example": "They might reject the offer.",
+        "exampleTr": "Teklifi reddedebilirler."
+      },
+      {
+        "word": "interject",
+        "parts": [
+          {
+            "text": "inter",
+            "type": "prefix",
+            "meaningTr": "araya"
+          },
+          {
+            "text": "ject",
+            "type": "root",
+            "meaningTr": "atmak"
+          }
+        ],
+        "meaningTr": "araya girmek, söz arasına eklemek",
+        "hintTr": "Ortaya bir söz atmak → konuşmaya araya girerek katılmak.",
+        "example": "May I interject for a moment?",
+        "exampleTr": "Bir an araya girebilir miyim?"
+      },
+      {
+        "word": "project",
+        "parts": [
+          {
+            "text": "pro",
+            "type": "prefix",
+            "meaningTr": "öne, ileriye"
+          },
+          {
+            "text": "ject",
+            "type": "root",
+            "meaningTr": "atmak"
+          }
+        ],
+        "meaningTr": "yansıtmak",
+        "hintTr": "İleriye atma fikri, görüntüyü bir yüzeye yansıtmaya dönüşmüş.",
+        "example": "We can project the image on the wall.",
+        "exampleTr": "Görüntüyü duvara yansıtabiliriz."
+      }
+    ]
+  },
+  {
+    "id": "mit-miss",
+    "root": "mit / miss",
+    "origin": "Latince: mittere, missus",
+    "meaningTr": "göndermek",
+    "words": [
+      {
+        "word": "transmit",
+        "parts": [
+          {
+            "text": "trans",
+            "type": "prefix",
+            "meaningTr": "karşıya"
+          },
+          {
+            "text": "mit",
+            "type": "root",
+            "meaningTr": "göndermek"
+          }
+        ],
+        "meaningTr": "iletmek",
+        "hintTr": "Karşıya göndermek → iletmek.",
+        "example": "Radios transmit signals.",
+        "exampleTr": "Radyolar sinyal iletir."
+      },
+      {
+        "word": "emit",
+        "parts": [
+          {
+            "text": "e",
+            "type": "prefix",
+            "meaningTr": "dışarı"
+          },
+          {
+            "text": "mit",
+            "type": "root",
+            "meaningTr": "göndermek"
+          }
+        ],
+        "meaningTr": "yaymak, salmak",
+        "hintTr": "Dışarı göndermek → ışık, ses veya gaz yaymak.",
+        "example": "These lamps emit little heat.",
+        "exampleTr": "Bu lambalar az ısı yayar."
+      },
+      {
+        "word": "submit",
+        "parts": [
+          {
+            "text": "sub",
+            "type": "prefix",
+            "meaningTr": "alta, altına"
+          },
+          {
+            "text": "mit",
+            "type": "root",
+            "meaningTr": "göndermek"
+          }
+        ],
+        "meaningTr": "sunmak, teslim etmek",
+        "hintTr": "Yetkili birinin önüne göndermek → incelemeye sunmak.",
+        "example": "Submit your application by Friday.",
+        "exampleTr": "Başvurunu cumaya kadar teslim et."
+      },
+      {
+        "word": "dismiss",
+        "parts": [
+          {
+            "text": "dis",
+            "type": "prefix",
+            "meaningTr": "uzağa"
+          },
+          {
+            "text": "miss",
+            "type": "root",
+            "meaningTr": "göndermek"
+          }
+        ],
+        "meaningTr": "göndermek, görevden almak",
+        "hintTr": "Uzağa göndermek → birini işinden veya görevi başından uzaklaştırmak.",
+        "example": "The board may dismiss the manager.",
+        "exampleTr": "Kurul müdürü görevden alabilir."
+      },
+      {
+        "word": "mission",
+        "parts": [
+          {
+            "text": "miss",
+            "type": "root",
+            "meaningTr": "göndermek"
+          },
+          {
+            "text": "ion",
+            "type": "suffix",
+            "meaningTr": "eylem veya görev"
+          }
+        ],
+        "meaningTr": "görev, misyon",
+        "hintTr": "Birinin gönderildiği iş → görev.",
+        "example": "The crew completed its mission.",
+        "exampleTr": "Ekip görevini tamamladı."
+      }
+    ]
+  },
+  {
+    "id": "vid-vis",
+    "root": "vid / vis",
+    "origin": "Latince: videre, visus",
+    "meaningTr": "görmek",
+    "words": [
+      {
+        "word": "visible",
+        "parts": [
+          {
+            "text": "vis",
+            "type": "root",
+            "meaningTr": "görmek"
+          },
+          {
+            "text": "ible",
+            "type": "suffix",
+            "meaningTr": "yapılabilir"
+          }
+        ],
+        "meaningTr": "görülebilir",
+        "hintTr": "Görülebilen → görünür.",
+        "example": "The moon is visible tonight.",
+        "exampleTr": "Ay bu gece görülebiliyor."
+      },
+      {
+        "word": "invisible",
+        "parts": [
+          {
+            "text": "in",
+            "type": "prefix",
+            "meaningTr": "değil"
+          },
+          {
+            "text": "vis",
+            "type": "root",
+            "meaningTr": "görmek"
+          },
+          {
+            "text": "ible",
+            "type": "suffix",
+            "meaningTr": "yapılabilir"
+          }
+        ],
+        "meaningTr": "görünmez",
+        "hintTr": "Görülebilir olmayan → görünmez.",
+        "example": "The gas is invisible.",
+        "exampleTr": "Gaz gözle görülmez."
+      },
+      {
+        "word": "vision",
+        "parts": [
+          {
+            "text": "vis",
+            "type": "root",
+            "meaningTr": "görmek"
+          },
+          {
+            "text": "ion",
+            "type": "suffix",
+            "meaningTr": "eylem, yeti"
+          }
+        ],
+        "meaningTr": "görme yetisi",
+        "hintTr": "Görme eylemi veya becerisi → görme yetisi.",
+        "example": "Her vision improved after surgery.",
+        "exampleTr": "Ameliyattan sonra görmesi düzeldi."
+      },
+      {
+        "word": "visual",
+        "parts": [
+          {
+            "text": "vis",
+            "type": "root",
+            "meaningTr": "görmek"
+          },
+          {
+            "text": "ual",
+            "type": "suffix",
+            "meaningTr": "ile ilgili"
+          }
+        ],
+        "meaningTr": "görsel",
+        "hintTr": "Görmeyle ilgili → görsel.",
+        "example": "The book includes a visual guide.",
+        "exampleTr": "Kitapta görsel bir rehber var."
+      },
+      {
+        "word": "video",
+        "parts": [
+          {
+            "text": "vid",
+            "type": "root",
+            "meaningTr": "görmek"
+          },
+          {
+            "text": "eo",
+            "type": "suffix",
+            "meaningTr": "Latince fiil biçiminin kalanı"
+          }
+        ],
+        "meaningTr": "video, hareketli görüntü",
+        "hintTr": "Latince video “görüyorum” biçiminden, İngilizcede görüntü kaydına geçmiş.",
+        "example": "I watched a short video.",
+        "exampleTr": "Kısa bir video izledim."
+      }
+    ]
+  },
+  {
+    "id": "aud",
+    "root": "aud",
+    "origin": "Latince: audire",
+    "meaningTr": "duymak",
+    "words": [
+      {
+        "word": "audible",
+        "parts": [
+          {
+            "text": "aud",
+            "type": "root",
+            "meaningTr": "duymak"
+          },
+          {
+            "text": "ible",
+            "type": "suffix",
+            "meaningTr": "yapılabilir"
+          }
+        ],
+        "meaningTr": "duyulabilir",
+        "hintTr": "Duyulabilen → işitilebilir.",
+        "example": "The alarm is barely audible.",
+        "exampleTr": "Alarm güçlükle duyuluyor."
+      },
+      {
+        "word": "inaudible",
+        "parts": [
+          {
+            "text": "in",
+            "type": "prefix",
+            "meaningTr": "değil"
+          },
+          {
+            "text": "aud",
+            "type": "root",
+            "meaningTr": "duymak"
+          },
+          {
+            "text": "ible",
+            "type": "suffix",
+            "meaningTr": "yapılabilir"
+          }
+        ],
+        "meaningTr": "duyulmaz, işitilemez",
+        "hintTr": "Duyulabilir olmayan → işitilemez.",
+        "example": "Her reply was almost inaudible.",
+        "exampleTr": "Yanıtı neredeyse hiç duyulmuyordu."
+      },
+      {
+        "word": "audience",
+        "parts": [
+          {
+            "text": "aud",
+            "type": "root",
+            "meaningTr": "duymak"
+          },
+          {
+            "text": "ience",
+            "type": "suffix",
+            "meaningTr": "topluluk"
+          }
+        ],
+        "meaningTr": "dinleyiciler, izleyiciler",
+        "hintTr": "Dinleyen topluluk → dinleyiciler veya izleyiciler.",
+        "example": "The audience laughed.",
+        "exampleTr": "Seyirciler güldü."
+      },
+      {
+        "word": "auditory",
+        "parts": [
+          {
+            "text": "aud",
+            "type": "root",
+            "meaningTr": "duymak"
+          },
+          {
+            "text": "itory",
+            "type": "suffix",
+            "meaningTr": "ile ilgili"
+          }
+        ],
+        "meaningTr": "işitsel",
+        "hintTr": "Duymayla ilgili → işitsel.",
+        "example": "The test measures auditory memory.",
+        "exampleTr": "Test işitsel belleği ölçer."
+      },
+      {
+        "word": "auditorium",
+        "parts": [
+          {
+            "text": "aud",
+            "type": "root",
+            "meaningTr": "duymak"
+          },
+          {
+            "text": "itorium",
+            "type": "suffix",
+            "meaningTr": "yer"
+          }
+        ],
+        "meaningTr": "gösteri veya konferans salonu",
+        "hintTr": "Dinlemek için toplanılan yer → salon.",
+        "example": "The auditorium was full.",
+        "exampleTr": "Konferans salonu doluydu."
+      }
+    ]
+  },
+  {
+    "id": "bene",
+    "root": "bene",
+    "origin": "Latince: bene",
+    "meaningTr": "iyi",
+    "words": [
+      {
+        "word": "benefit",
+        "parts": [
+          {
+            "text": "bene",
+            "type": "root",
+            "meaningTr": "iyi"
+          },
+          {
+            "text": "fit",
+            "type": "root",
+            "meaningTr": "yapmak, sağlamak"
+          }
+        ],
+        "meaningTr": "yarar, fayda",
+        "hintTr": "Frans?zca bienfait ve Latince benefactum ?zerinden ?iyi yap?lm?? ?ey? fikrinden sa?lanan yarara ge?mi?.",
+        "example": "A short walk has one clear benefit.",
+        "exampleTr": "Kısa bir yürüyüşün belirgin bir faydası var."
+      },
+      {
+        "word": "benefactor",
+        "parts": [
+          {
+            "text": "bene",
+            "type": "root",
+            "meaningTr": "iyi"
+          },
+          {
+            "text": "fact",
+            "type": "root",
+            "meaningTr": "yapmak"
+          },
+          {
+            "text": "or",
+            "type": "suffix",
+            "meaningTr": "eylemi yapan ki?i"
+          }
+        ],
+        "meaningTr": "hayırsever, maddi destekçi",
+        "hintTr": "İyilik yapan kişi → destekçi.",
+        "example": "A benefactor paid for the library.",
+        "exampleTr": "Kütüphanenin masraflarını bir hayırsever karşıladı."
+      },
+      {
+        "word": "benevolent",
+        "parts": [
+          {
+            "text": "bene",
+            "type": "root",
+            "meaningTr": "iyi"
+          },
+          {
+            "text": "vol",
+            "type": "root",
+            "meaningTr": "istemek"
+          },
+          {
+            "text": "ent",
+            "type": "suffix",
+            "meaningTr": "nitelik"
+          }
+        ],
+        "meaningTr": "iyiliksever",
+        "hintTr": "Birinin iyiliğini istemek → iyiliksever olmak.",
+        "example": "She was a benevolent leader.",
+        "exampleTr": "İyiliksever bir liderdi."
+      },
+      {
+        "word": "benediction",
+        "parts": [
+          {
+            "text": "bene",
+            "type": "root",
+            "meaningTr": "iyi"
+          },
+          {
+            "text": "dict",
+            "type": "root",
+            "meaningTr": "söylemek"
+          },
+          {
+            "text": "ion",
+            "type": "suffix",
+            "meaningTr": "eylem"
+          }
+        ],
+        "meaningTr": "hayır duası",
+        "hintTr": "İyi söz söylemek → kutsama veya hayır duası.",
+        "example": "The priest offered a benediction.",
+        "exampleTr": "Rahip bir hayır duası okudu."
+      },
+      {
+        "word": "beneficial",
+        "parts": [
+          {
+            "text": "bene",
+            "type": "root",
+            "meaningTr": "iyi"
+          },
+          {
+            "text": "fic",
+            "type": "root",
+            "meaningTr": "sağlamak"
+          },
+          {
+            "text": "ial",
+            "type": "suffix",
+            "meaningTr": "ile ilgili"
+          }
+        ],
+        "meaningTr": "yararlı",
+        "hintTr": "İyi sonuç sağlamak → yararlı olmak.",
+        "example": "Regular sleep is beneficial.",
+        "exampleTr": "Düzenli uyku yararlıdır."
+      }
+    ]
+  },
+  {
+    "id": "mal",
+    "root": "mal",
+    "origin": "Latince: malus, male",
+    "meaningTr": "kötü",
+    "words": [
+      {
+        "word": "malfunction",
+        "parts": [
+          {
+            "text": "mal",
+            "type": "prefix",
+            "meaningTr": "kötü"
+          },
+          {
+            "text": "function",
+            "type": "root",
+            "meaningTr": "çalışma, işlev"
+          }
+        ],
+        "meaningTr": "arıza",
+        "hintTr": "Kötü çalışan bir sistem → arıza.",
+        "example": "A malfunction stopped the lift.",
+        "exampleTr": "Bir arıza asansörü durdurdu."
+      },
+      {
+        "word": "malnutrition",
+        "parts": [
+          {
+            "text": "mal",
+            "type": "prefix",
+            "meaningTr": "kötü"
+          },
+          {
+            "text": "nutrition",
+            "type": "root",
+            "meaningTr": "beslenme"
+          }
+        ],
+        "meaningTr": "yetersiz veya dengesiz beslenme",
+        "hintTr": "Kötü beslenme burada eksik ya da dengesiz besin alımı demektir.",
+        "example": "The clinic treats malnutrition.",
+        "exampleTr": "Klinik yetersiz beslenme vakalarını tedavi ediyor."
+      },
+      {
+        "word": "maltreat",
+        "parts": [
+          {
+            "text": "mal",
+            "type": "prefix",
+            "meaningTr": "kötü"
+          },
+          {
+            "text": "treat",
+            "type": "root",
+            "meaningTr": "davranmak"
+          }
+        ],
+        "meaningTr": "kötü muamele etmek",
+        "hintTr": "Kötü davranmak → kötü muamele etmek.",
+        "example": "It is wrong to maltreat animals.",
+        "exampleTr": "Hayvanlara kötü muamele etmek yanlıştır."
+      },
+      {
+        "word": "malpractice",
+        "parts": [
+          {
+            "text": "mal",
+            "type": "prefix",
+            "meaningTr": "kötü"
+          },
+          {
+            "text": "practice",
+            "type": "root",
+            "meaningTr": "meslek uygulaması"
+          }
+        ],
+        "meaningTr": "meslek hatası",
+        "hintTr": "Meslekte kabul edilen standartlara aykırı uygulama → meslek hatası.",
+        "example": "The hospital investigated the malpractice claim.",
+        "exampleTr": "Hastane tıbbi uygulama hatası iddiasını araştırdı."
+      },
+      {
+        "word": "malodor",
+        "parts": [
+          {
+            "text": "mal",
+            "type": "prefix",
+            "meaningTr": "kötü"
+          },
+          {
+            "text": "odor",
+            "type": "root",
+            "meaningTr": "koku"
+          }
+        ],
+        "meaningTr": "pis koku",
+        "hintTr": "Kötü koku → pis koku.",
+        "example": "A malodor came from the drain.",
+        "exampleTr": "Giderden pis bir koku geliyordu."
+      }
+    ]
+  },
+  {
+    "id": "bio",
+    "root": "bio",
+    "origin": "Yunanca: bios",
+    "meaningTr": "yaşam",
+    "words": [
+      {
+        "word": "biology",
+        "parts": [
+          {
+            "text": "bio",
+            "type": "prefix",
+            "meaningTr": "yaşam"
+          },
+          {
+            "text": "log",
+            "type": "root",
+            "meaningTr": "inceleme"
+          },
+          {
+            "text": "y",
+            "type": "suffix",
+            "meaningTr": "alan"
+          }
+        ],
+        "meaningTr": "biyoloji",
+        "hintTr": "Yaşamı inceleyen alan → biyoloji.",
+        "example": "She studies biology.",
+        "exampleTr": "Biyoloji okuyor."
+      },
+      {
+        "word": "biography",
+        "parts": [
+          {
+            "text": "bio",
+            "type": "prefix",
+            "meaningTr": "yaşam"
+          },
+          {
+            "text": "graph",
+            "type": "root",
+            "meaningTr": "yazmak"
+          },
+          {
+            "text": "y",
+            "type": "suffix",
+            "meaningTr": "tür, ürün"
+          }
+        ],
+        "meaningTr": "biyografi",
+        "hintTr": "Bir yaşamı yazıyla anlatmak → biyografi.",
+        "example": "He wrote a biography of Ada Lovelace.",
+        "exampleTr": "Ada Lovelace'ın biyografisini yazdı."
+      },
+      {
+        "word": "biodiversity",
+        "parts": [
+          {
+            "text": "bio",
+            "type": "prefix",
+            "meaningTr": "canlılar"
+          },
+          {
+            "text": "diversity",
+            "type": "root",
+            "meaningTr": "çeşitlilik"
+          }
+        ],
+        "meaningTr": "biyolojik çeşitlilik",
+        "hintTr": "Canlıların çeşitliliği → biyoçeşitlilik.",
+        "example": "The wetlands support biodiversity.",
+        "exampleTr": "Sulak alanlar biyolojik çeşitliliği destekler."
+      },
+      {
+        "word": "biofuel",
+        "parts": [
+          {
+            "text": "bio",
+            "type": "prefix",
+            "meaningTr": "canlı kaynak"
+          },
+          {
+            "text": "fuel",
+            "type": "root",
+            "meaningTr": "yakıt"
+          }
+        ],
+        "meaningTr": "biyoyakıt",
+        "hintTr": "Canlılardan veya organik maddeden elde edilen yakıt → biyoyakıt.",
+        "example": "The bus runs on biofuel.",
+        "exampleTr": "Otobüs biyoyakıtla çalışıyor."
+      },
+      {
+        "word": "biosphere",
+        "parts": [
+          {
+            "text": "bio",
+            "type": "prefix",
+            "meaningTr": "canlılar"
+          },
+          {
+            "text": "sphere",
+            "type": "root",
+            "meaningTr": "küre, alan"
+          }
+        ],
+        "meaningTr": "biyosfer, yaşam küresi",
+        "hintTr": "Dünya'nın yaşam barındıran bölümü → biyosfer.",
+        "example": "Oceans are part of the biosphere.",
+        "exampleTr": "Okyanuslar biyosferin bir parçasıdır."
+      }
+    ]
+  },
+  {
+    "id": "graph",
+    "root": "graph",
+    "origin": "Yunanca: graphein",
+    "meaningTr": "yazmak, çizmek",
+    "words": [
+      {
+        "word": "graph",
+        "parts": [
+          {
+            "text": "graph",
+            "type": "root",
+            "meaningTr": "yazmak, çizmek"
+          }
+        ],
+        "meaningTr": "grafik",
+        "hintTr": "Veriyi çizimle göstermek → grafik.",
+        "example": "The graph shows a steady rise.",
+        "exampleTr": "Grafik istikrarlı bir artış gösteriyor."
+      },
+      {
+        "word": "photograph",
+        "parts": [
+          {
+            "text": "photo",
+            "type": "root",
+            "meaningTr": "ışık"
+          },
+          {
+            "text": "graph",
+            "type": "root",
+            "meaningTr": "kayıt, çizim"
+          }
+        ],
+        "meaningTr": "fotoğraf",
+        "hintTr": "Işıkla kaydedilen görüntü → fotoğraf.",
+        "example": "She took a photograph of the tree.",
+        "exampleTr": "Ağacın fotoğrafını çekti."
+      },
+      {
+        "word": "autograph",
+        "parts": [
+          {
+            "text": "auto",
+            "type": "root",
+            "meaningTr": "kendi"
+          },
+          {
+            "text": "graph",
+            "type": "root",
+            "meaningTr": "yazmak"
+          }
+        ],
+        "meaningTr": "imza",
+        "hintTr": "Kendi el yazısı → özellikle tanınmış birinin imzası.",
+        "example": "He asked for an autograph.",
+        "exampleTr": "İmza istedi."
+      },
+      {
+        "word": "calligraphy",
+        "parts": [
+          {
+            "text": "calli",
+            "type": "root",
+            "meaningTr": "güzel"
+          },
+          {
+            "text": "graph",
+            "type": "root",
+            "meaningTr": "yazmak"
+          },
+          {
+            "text": "y",
+            "type": "suffix",
+            "meaningTr": "alan, yöntem"
+          }
+        ],
+        "meaningTr": "güzel yazı sanatı",
+        "hintTr": "Güzel yazmak → güzel yazı sanatı.",
+        "example": "The museum offers calligraphy classes.",
+        "exampleTr": "Müze güzel yazı dersleri veriyor."
+      },
+      {
+        "word": "geography",
+        "parts": [
+          {
+            "text": "geo",
+            "type": "root",
+            "meaningTr": "yeryüzü"
+          },
+          {
+            "text": "graph",
+            "type": "root",
+            "meaningTr": "betimlemek"
+          },
+          {
+            "text": "y",
+            "type": "suffix",
+            "meaningTr": "alan"
+          }
+        ],
+        "meaningTr": "coğrafya",
+        "hintTr": "Yeryüzünü betimlemek → coğrafya.",
+        "example": "Geography was her favorite subject.",
+        "exampleTr": "En sevdiği ders coğrafyaydı."
+      }
+    ]
+  },
+  {
+    "id": "tele",
+    "root": "tele",
+    "origin": "Yunanca: tēle",
+    "meaningTr": "uzak",
+    "words": [
+      {
+        "word": "telephone",
+        "parts": [
+          {
+            "text": "tele",
+            "type": "prefix",
+            "meaningTr": "uzak"
+          },
+          {
+            "text": "phone",
+            "type": "root",
+            "meaningTr": "ses"
+          }
+        ],
+        "meaningTr": "telefon",
+        "hintTr": "Uzağa ses ileten araç → telefon.",
+        "example": "The telephone rang twice.",
+        "exampleTr": "Telefon iki kez çaldı."
+      },
+      {
+        "word": "telescope",
+        "parts": [
+          {
+            "text": "tele",
+            "type": "prefix",
+            "meaningTr": "uzak"
+          },
+          {
+            "text": "scope",
+            "type": "root",
+            "meaningTr": "bakma aracı"
+          }
+        ],
+        "meaningTr": "teleskop",
+        "hintTr": "Uzağa bakmayı sağlayan araç → teleskop.",
+        "example": "We saw Saturn through the telescope.",
+        "exampleTr": "Teleskopla Satürn'ü gördük."
+      },
+      {
+        "word": "television",
+        "parts": [
+          {
+            "text": "tele",
+            "type": "prefix",
+            "meaningTr": "uzak"
+          },
+          {
+            "text": "vision",
+            "type": "root",
+            "meaningTr": "görme"
+          }
+        ],
+        "meaningTr": "televizyon",
+        "hintTr": "Uzaktaki görüntüyü görmeye yarayan sistem → televizyon.",
+        "example": "He turned off the television.",
+        "exampleTr": "Televizyonu kapattı."
+      },
+      {
+        "word": "telemedicine",
+        "parts": [
+          {
+            "text": "tele",
+            "type": "prefix",
+            "meaningTr": "uzak"
+          },
+          {
+            "text": "medicine",
+            "type": "root",
+            "meaningTr": "tıp"
+          }
+        ],
+        "meaningTr": "uzaktan sağlık hizmeti",
+        "hintTr": "Uzaktan verilen tıbbi hizmet → teletıp.",
+        "example": "Telemedicine helps rural patients.",
+        "exampleTr": "Teletıp kırsaldaki hastalara yardımcı olur."
+      },
+      {
+        "word": "telegram",
+        "parts": [
+          {
+            "text": "tele",
+            "type": "prefix",
+            "meaningTr": "uzak"
+          },
+          {
+            "text": "gram",
+            "type": "root",
+            "meaningTr": "yazılı ileti"
+          }
+        ],
+        "meaningTr": "telgraf mesajı",
+        "hintTr": "Uzağa gönderilen yazılı ileti → telgraf mesajı.",
+        "example": "She sent a telegram to her brother.",
+        "exampleTr": "Kardeşine bir telgraf gönderdi."
+      }
+    ]
+  },
+  {
+    "id": "phon",
+    "root": "phon",
+    "origin": "Yunanca: phōnē",
+    "meaningTr": "ses",
+    "words": [
+      {
+        "word": "microphone",
+        "parts": [
+          {
+            "text": "micro",
+            "type": "root",
+            "meaningTr": "küçük, zayıf"
+          },
+          {
+            "text": "phon",
+            "type": "root",
+            "meaningTr": "ses"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "mikrofon",
+        "hintTr": "Zayıf sesi alan ve ileten araç → mikrofon.",
+        "example": "Please speak into the microphone.",
+        "exampleTr": "Lütfen mikrofona konuş."
+      },
+      {
+        "word": "megaphone",
+        "parts": [
+          {
+            "text": "mega",
+            "type": "root",
+            "meaningTr": "büyük"
+          },
+          {
+            "text": "phon",
+            "type": "root",
+            "meaningTr": "ses"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "megafon",
+        "hintTr": "Sesi büyütüp uzağa ileten araç → megafon.",
+        "example": "She used a megaphone to call for help.",
+        "exampleTr": "Yardım çağırmak için megafon kullandı."
+      },
+      {
+        "word": "homophone",
+        "parts": [
+          {
+            "text": "homo",
+            "type": "root",
+            "meaningTr": "aynı"
+          },
+          {
+            "text": "phon",
+            "type": "root",
+            "meaningTr": "ses"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "eş sesli sözcük",
+        "hintTr": "Sesi aynı olan sözcük → eş sesli.",
+        "example": "The word ‘flour’ is a homophone of ‘flower’.",
+        "exampleTr": "‘Flour’ ve ‘flower’ eş seslidir."
+      },
+      {
+        "word": "phonetic",
+        "parts": [
+          {
+            "text": "phon",
+            "type": "root",
+            "meaningTr": "ses"
+          },
+          {
+            "text": "etic",
+            "type": "suffix",
+            "meaningTr": "ile ilgili"
+          }
+        ],
+        "meaningTr": "sesbilgisel, fonetik",
+        "hintTr": "Konuşma sesleriyle ilgili → fonetik.",
+        "example": "We used a phonetic spelling.",
+        "exampleTr": "Söylenişi gösteren bir yazım kullandık."
+      },
+      {
+        "word": "phoneme",
+        "parts": [
+          {
+            "text": "phon",
+            "type": "root",
+            "meaningTr": "ses"
+          },
+          {
+            "text": "eme",
+            "type": "suffix",
+            "meaningTr": "birim"
+          }
+        ],
+        "meaningTr": "sesbirim",
+        "hintTr": "Anlam farkı yaratabilen en küçük ses birimi → sesbirim.",
+        "example": "Changing one phoneme can change the word.",
+        "exampleTr": "Tek bir sesbirimi değiştirmek sözcüğü değiştirebilir."
+      }
+    ]
+  },
+  {
+    "id": "chron",
+    "root": "chron",
+    "origin": "Yunanca: chronos",
+    "meaningTr": "zaman",
+    "words": [
+      {
+        "word": "chronology",
+        "parts": [
+          {
+            "text": "chron",
+            "type": "root",
+            "meaningTr": "zaman"
+          },
+          {
+            "text": "o",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "log",
+            "type": "root",
+            "meaningTr": "inceleme, sıralama"
+          },
+          {
+            "text": "y",
+            "type": "suffix",
+            "meaningTr": "alan, düzen"
+          }
+        ],
+        "meaningTr": "kronoloji, zaman dizimi",
+        "hintTr": "Olayları zamana göre sıralamak → kronoloji.",
+        "example": "The book includes a chronology.",
+        "exampleTr": "Kitapta bir kronoloji var."
+      },
+      {
+        "word": "chronometer",
+        "parts": [
+          {
+            "text": "chron",
+            "type": "root",
+            "meaningTr": "zaman"
+          },
+          {
+            "text": "o",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "meter",
+            "type": "root",
+            "meaningTr": "ölçü aleti"
+          }
+        ],
+        "meaningTr": "kronometre, hassas saat",
+        "hintTr": "Zamanı hassas ölçen alet → kronometre.",
+        "example": "The ship carried a chronometer.",
+        "exampleTr": "Gemide hassas bir deniz saati vardı."
+      },
+      {
+        "word": "chronic",
+        "parts": [
+          {
+            "text": "chron",
+            "type": "root",
+            "meaningTr": "zaman"
+          },
+          {
+            "text": "ic",
+            "type": "suffix",
+            "meaningTr": "ile ilgili, nitelik"
+          }
+        ],
+        "meaningTr": "kronik, uzun süren",
+        "hintTr": "Zamanla ilgili olan → uzun süre devam eden.",
+        "example": "He has chronic back pain.",
+        "exampleTr": "Kronik sırt ağrısı var."
+      },
+      {
+        "word": "synchronize",
+        "parts": [
+          {
+            "text": "syn",
+            "type": "prefix",
+            "meaningTr": "birlikte"
+          },
+          {
+            "text": "chron",
+            "type": "root",
+            "meaningTr": "zaman"
+          },
+          {
+            "text": "ize",
+            "type": "suffix",
+            "meaningTr": "duruma getirmek"
+          }
+        ],
+        "meaningTr": "eşzamanlamak",
+        "hintTr": "Aynı zamanda çalışacak biçimde ayarlamak → eşzamanlamak.",
+        "example": "Synchronize the clocks before the test.",
+        "exampleTr": "Testten önce saatleri eşzamanla."
+      },
+      {
+        "word": "asynchronous",
+        "parts": [
+          {
+            "text": "a",
+            "type": "prefix",
+            "meaningTr": "değil"
+          },
+          {
+            "text": "syn",
+            "type": "prefix",
+            "meaningTr": "birlikte"
+          },
+          {
+            "text": "chron",
+            "type": "root",
+            "meaningTr": "zaman"
+          },
+          {
+            "text": "ous",
+            "type": "suffix",
+            "meaningTr": "nitelik"
+          }
+        ],
+        "meaningTr": "eşzamansız",
+        "hintTr": "Aynı anda yapılması gerekmeyen → eşzamansız.",
+        "example": "The course uses asynchronous lessons.",
+        "exampleTr": "Dersler eşzamansız yürütülüyor."
+      }
+    ]
+  },
+  {
+    "id": "therm",
+    "root": "therm",
+    "origin": "Yunanca: thermos, thermē",
+    "meaningTr": "ısı",
+    "words": [
+      {
+        "word": "thermal",
+        "parts": [
+          {
+            "text": "therm",
+            "type": "root",
+            "meaningTr": "ısı"
+          },
+          {
+            "text": "al",
+            "type": "suffix",
+            "meaningTr": "ile ilgili"
+          }
+        ],
+        "meaningTr": "ısıl, ısıyla ilgili",
+        "hintTr": "Isıyla ilgili → ısıl.",
+        "example": "The coat has a thermal lining.",
+        "exampleTr": "Montun ısı yalıtımlı bir astarı var."
+      },
+      {
+        "word": "thermometer",
+        "parts": [
+          {
+            "text": "therm",
+            "type": "root",
+            "meaningTr": "ısı"
+          },
+          {
+            "text": "o",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "meter",
+            "type": "root",
+            "meaningTr": "ölçü aleti"
+          }
+        ],
+        "meaningTr": "termometre",
+        "hintTr": "Isıyla ilgili ölçüm yapan, sıcaklığı gösteren araç → termometre.",
+        "example": "Check the thermometer.",
+        "exampleTr": "Termometreye bak."
+      },
+      {
+        "word": "thermostat",
+        "parts": [
+          {
+            "text": "therm",
+            "type": "root",
+            "meaningTr": "ısı"
+          },
+          {
+            "text": "o",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "stat",
+            "type": "root",
+            "meaningTr": "sabit tutan düzenek"
+          }
+        ],
+        "meaningTr": "termostat",
+        "hintTr": "Sıcaklığı ayarlanan değerde tutan düzenek → termostat.",
+        "example": "Set the thermostat to twenty degrees.",
+        "exampleTr": "Termostatı yirmi dereceye ayarla."
+      },
+      {
+        "word": "geothermal",
+        "parts": [
+          {
+            "text": "geo",
+            "type": "root",
+            "meaningTr": "yeryüzü"
+          },
+          {
+            "text": "therm",
+            "type": "root",
+            "meaningTr": "ısı"
+          },
+          {
+            "text": "al",
+            "type": "suffix",
+            "meaningTr": "ile ilgili"
+          }
+        ],
+        "meaningTr": "jeotermal",
+        "hintTr": "Yer içindeki ısıyla ilgili → jeotermal.",
+        "example": "The town uses geothermal energy.",
+        "exampleTr": "Kasaba jeotermal enerji kullanıyor."
+      },
+      {
+        "word": "thermoplastic",
+        "parts": [
+          {
+            "text": "therm",
+            "type": "root",
+            "meaningTr": "ısı"
+          },
+          {
+            "text": "o",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "plastic",
+            "type": "root",
+            "meaningTr": "biçimlendirilebilir madde"
+          }
+        ],
+        "meaningTr": "termoplastik",
+        "hintTr": "Isıtılınca biçim verilebilen plastik → termoplastik.",
+        "example": "This container is made of thermoplastic.",
+        "exampleTr": "Bu kap termoplastikten yapılmış."
+      }
+    ]
+  },
+  {
+    "id": "hydr",
+    "root": "hydr",
+    "origin": "Yunanca: hydōr",
+    "meaningTr": "su",
+    "words": [
+      {
+        "word": "hydrate",
+        "parts": [
+          {
+            "text": "hydr",
+            "type": "root",
+            "meaningTr": "su"
+          },
+          {
+            "text": "ate",
+            "type": "suffix",
+            "meaningTr": "sağlamak, işlem yapmak"
+          }
+        ],
+        "meaningTr": "su vermek, vücudun su ihtiyacını karşılamak",
+        "hintTr": "Su sağlamak → su ihtiyacını karşılamak.",
+        "example": "Drink water to hydrate after exercise.",
+        "exampleTr": "Egzersizden sonra su ihtiyacını karşılamak için su iç."
+      },
+      {
+        "word": "dehydrate",
+        "parts": [
+          {
+            "text": "de",
+            "type": "prefix",
+            "meaningTr": "uzaklaştırma"
+          },
+          {
+            "text": "hydr",
+            "type": "root",
+            "meaningTr": "su"
+          },
+          {
+            "text": "ate",
+            "type": "suffix",
+            "meaningTr": "işlem yapmak"
+          }
+        ],
+        "meaningTr": "suyunu almak, susuz bırakmak",
+        "hintTr": "Suyu uzaklaştırmak → kurutmak veya susuz bırakmak.",
+        "example": "We dehydrate apples to preserve them.",
+        "exampleTr": "Elmaları saklamak için kurutuyoruz."
+      },
+      {
+        "word": "rehydrate",
+        "parts": [
+          {
+            "text": "re",
+            "type": "prefix",
+            "meaningTr": "yeniden"
+          },
+          {
+            "text": "hydr",
+            "type": "root",
+            "meaningTr": "su"
+          },
+          {
+            "text": "ate",
+            "type": "suffix",
+            "meaningTr": "sağlamak"
+          }
+        ],
+        "meaningTr": "yeniden su kazandırmak",
+        "hintTr": "Giden suyu geri vermek → yeniden su kazandırmak.",
+        "example": "Soak the beans to rehydrate them.",
+        "exampleTr": "Fasulyeler yeniden su çeksin diye onları ıslat."
+      },
+      {
+        "word": "hydroelectric",
+        "parts": [
+          {
+            "text": "hydr",
+            "type": "root",
+            "meaningTr": "su"
+          },
+          {
+            "text": "o",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "electric",
+            "type": "root",
+            "meaningTr": "elektrikle ilgili"
+          }
+        ],
+        "meaningTr": "hidroelektrik",
+        "hintTr": "Suyun hareketinden elektrik üretimiyle ilgili → hidroelektrik.",
+        "example": "The dam has a hydroelectric plant.",
+        "exampleTr": "Barajda hidroelektrik santrali var."
+      },
+      {
+        "word": "hydrotherapy",
+        "parts": [
+          {
+            "text": "hydr",
+            "type": "root",
+            "meaningTr": "su"
+          },
+          {
+            "text": "o",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "therapy",
+            "type": "root",
+            "meaningTr": "tedavi"
+          }
+        ],
+        "meaningTr": "su tedavisi, hidroterapi",
+        "hintTr": "Suyla uygulanan tedavi → hidroterapi.",
+        "example": "Hydrotherapy helped with her recovery.",
+        "exampleTr": "Hidroterapi iyileşmesine yardımcı oldu."
+      }
+    ]
+  },
+  {
+    "id": "geo",
+    "root": "geo",
+    "origin": "Yunanca: gē, geō-",
+    "meaningTr": "yeryüzü, toprak",
+    "words": [
+      {
+        "word": "geology",
+        "parts": [
+          {
+            "text": "geo",
+            "type": "prefix",
+            "meaningTr": "yeryüzü"
+          },
+          {
+            "text": "log",
+            "type": "root",
+            "meaningTr": "inceleme"
+          },
+          {
+            "text": "y",
+            "type": "suffix",
+            "meaningTr": "alan"
+          }
+        ],
+        "meaningTr": "jeoloji",
+        "hintTr": "Yeryüzünün maddesini ve tarihini incelemek → jeoloji.",
+        "example": "He teaches geology.",
+        "exampleTr": "Jeoloji dersi veriyor."
+      },
+      {
+        "word": "geometry",
+        "parts": [
+          {
+            "text": "geo",
+            "type": "prefix",
+            "meaningTr": "yeryüzü"
+          },
+          {
+            "text": "metry",
+            "type": "root",
+            "meaningTr": "ölçme"
+          }
+        ],
+        "meaningTr": "geometri",
+        "hintTr": "Eski “yer ölçme” adından biçimleri ve uzayı inceleyen matematik dalına.",
+        "example": "We learned about angles in geometry.",
+        "exampleTr": "Geometri dersinde açıları öğrendik."
+      },
+      {
+        "word": "geophysics",
+        "parts": [
+          {
+            "text": "geo",
+            "type": "prefix",
+            "meaningTr": "yeryüzü"
+          },
+          {
+            "text": "physics",
+            "type": "root",
+            "meaningTr": "fizik"
+          }
+        ],
+        "meaningTr": "jeofizik",
+        "hintTr": "Dünya'yı fizik yöntemleriyle incelemek → jeofizik.",
+        "example": "Geophysics helps us study earthquakes.",
+        "exampleTr": "Jeofizik depremleri incelememize yardımcı olur."
+      },
+      {
+        "word": "geopolitics",
+        "parts": [
+          {
+            "text": "geo",
+            "type": "prefix",
+            "meaningTr": "yeryüzü"
+          },
+          {
+            "text": "politics",
+            "type": "root",
+            "meaningTr": "siyaset"
+          }
+        ],
+        "meaningTr": "jeopolitik",
+        "hintTr": "Coğrafyanın siyasetle ilişkisini incelemek → jeopolitik.",
+        "example": "The article discusses regional geopolitics.",
+        "exampleTr": "Makale bölgesel jeopolitiği ele alıyor."
+      },
+      {
+        "word": "geomagnetism",
+        "parts": [
+          {
+            "text": "geo",
+            "type": "prefix",
+            "meaningTr": "yeryüzü"
+          },
+          {
+            "text": "magnetism",
+            "type": "root",
+            "meaningTr": "manyetizma"
+          }
+        ],
+        "meaningTr": "yer manyetizması",
+        "hintTr": "Dünya'nın manyetik alanıyla ilgili olaylar → yer manyetizması.",
+        "example": "A compass relies on geomagnetism.",
+        "exampleTr": "Pusula, Dünya'nın manyetik alanı sayesinde çalışır."
+      }
+    ]
+  },
+  {
+    "id": "micro",
+    "root": "micro",
+    "origin": "Yunanca: mikros",
+    "meaningTr": "küçük",
+    "words": [
+      {
+        "word": "microscope",
+        "parts": [
+          {
+            "text": "micro",
+            "type": "prefix",
+            "meaningTr": "küçük"
+          },
+          {
+            "text": "scope",
+            "type": "root",
+            "meaningTr": "bakma aracı"
+          }
+        ],
+        "meaningTr": "mikroskop",
+        "hintTr": "Küçük şeylere bakma aracı → mikroskop.",
+        "example": "Look at the cells under a microscope.",
+        "exampleTr": "Hücrelere mikroskopla bak."
+      },
+      {
+        "word": "microorganism",
+        "parts": [
+          {
+            "text": "micro",
+            "type": "prefix",
+            "meaningTr": "çok küçük"
+          },
+          {
+            "text": "organism",
+            "type": "root",
+            "meaningTr": "canlı"
+          }
+        ],
+        "meaningTr": "mikroorganizma",
+        "hintTr": "Çıplak gözle genellikle görülemeyecek kadar küçük canlı → mikroorganizma.",
+        "example": "A yeast cell is a microorganism.",
+        "exampleTr": "Maya hücresi bir mikroorganizmadır."
+      },
+      {
+        "word": "microchip",
+        "parts": [
+          {
+            "text": "micro",
+            "type": "prefix",
+            "meaningTr": "küçük"
+          },
+          {
+            "text": "chip",
+            "type": "root",
+            "meaningTr": "yonga"
+          }
+        ],
+        "meaningTr": "mikroçip",
+        "hintTr": "Çok küçük elektronik yonga → mikroçip.",
+        "example": "The card contains a microchip.",
+        "exampleTr": "Kartta bir mikroçip var."
+      },
+      {
+        "word": "microwave",
+        "parts": [
+          {
+            "text": "micro",
+            "type": "prefix",
+            "meaningTr": "çok kısa"
+          },
+          {
+            "text": "wave",
+            "type": "root",
+            "meaningTr": "dalga"
+          }
+        ],
+        "meaningTr": "mikrodalga",
+        "hintTr": "Kısa dalga boylu bir elektromanyetik dalga; günlük dilde bu dalgaları kullanan fırın.",
+        "example": "She heated the soup in the microwave.",
+        "exampleTr": "Çorbayı mikrodalga fırında ısıttı."
+      },
+      {
+        "word": "microclimate",
+        "parts": [
+          {
+            "text": "micro",
+            "type": "prefix",
+            "meaningTr": "küçük ölçekli"
+          },
+          {
+            "text": "climate",
+            "type": "root",
+            "meaningTr": "iklim"
+          }
+        ],
+        "meaningTr": "mikroiklim",
+        "hintTr": "Küçük bir alanın kendine özgü iklimi → mikroiklim.",
+        "example": "The valley has its own microclimate.",
+        "exampleTr": "Vadinin kendine özgü bir mikroiklimi var."
+      }
+    ]
+  },
+  {
+    "id": "auto",
+    "root": "auto",
+    "origin": "Yunanca: autos",
+    "meaningTr": "kendi, kendiliğinden",
+    "words": [
+      {
+        "word": "autobiography",
+        "parts": [
+          {
+            "text": "auto",
+            "type": "prefix",
+            "meaningTr": "kendi"
+          },
+          {
+            "text": "biography",
+            "type": "root",
+            "meaningTr": "yaşam öyküsü"
+          }
+        ],
+        "meaningTr": "otobiyografi",
+        "hintTr": "Kendi yaşam öykünü yazmak → otobiyografi.",
+        "example": "She published her autobiography.",
+        "exampleTr": "Otobiyografisini yayımladı."
+      },
+      {
+        "word": "automatic",
+        "parts": [
+          {
+            "text": "auto",
+            "type": "prefix",
+            "meaningTr": "kendiliğinden"
+          },
+          {
+            "text": "mat",
+            "type": "root",
+            "meaningTr": "hareket eden"
+          },
+          {
+            "text": "ic",
+            "type": "suffix",
+            "meaningTr": "nitelik"
+          }
+        ],
+        "meaningTr": "otomatik",
+        "hintTr": "Kendiliğinden işleyen → otomatik.",
+        "example": "The door has an automatic lock.",
+        "exampleTr": "Kapıda otomatik kilit var."
+      },
+      {
+        "word": "automobile",
+        "parts": [
+          {
+            "text": "auto",
+            "type": "prefix",
+            "meaningTr": "kendi"
+          },
+          {
+            "text": "mobile",
+            "type": "root",
+            "meaningTr": "hareketli"
+          }
+        ],
+        "meaningTr": "otomobil",
+        "hintTr": "Kendi gücüyle hareket eden → otomobil.",
+        "example": "The first automobile drew a crowd.",
+        "exampleTr": "İlk otomobil kalabalığı topladı."
+      },
+      {
+        "word": "autopilot",
+        "parts": [
+          {
+            "text": "auto",
+            "type": "prefix",
+            "meaningTr": "kendi"
+          },
+          {
+            "text": "pilot",
+            "type": "root",
+            "meaningTr": "yöneten düzenek"
+          }
+        ],
+        "meaningTr": "otopilot",
+        "hintTr": "Aracı belirli koşullarda kendi başına yöneten sistem → otopilot.",
+        "example": "The pilot switched on the autopilot.",
+        "exampleTr": "Pilot otopilotu devreye aldı."
+      },
+      {
+        "word": "autoimmune",
+        "parts": [
+          {
+            "text": "auto",
+            "type": "prefix",
+            "meaningTr": "kendi"
+          },
+          {
+            "text": "immun",
+            "type": "root",
+            "meaningTr": "bağışıklıkla ilgili"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "otoimmün",
+        "hintTr": "Bağışıklık sisteminin kişinin kendi dokularına yönelmesi → otoimmün.",
+        "example": "Lupus is an autoimmune disease.",
+        "exampleTr": "Lupus otoimmün bir hastalıktır."
+      }
+    ]
+  },
+  {
+    "id": "scope",
+    "root": "scope",
+    "origin": "Yunanca: skopein",
+    "meaningTr": "bakmak, incelemek",
+    "words": [
+      {
+        "word": "periscope",
+        "parts": [
+          {
+            "text": "peri",
+            "type": "root",
+            "meaningTr": "çevre"
+          },
+          {
+            "text": "scope",
+            "type": "root",
+            "meaningTr": "bakma aracı"
+          }
+        ],
+        "meaningTr": "periskop",
+        "hintTr": "Doğrudan görüş hattının dışına, çevreye bakmayı sağlayan araç → periskop.",
+        "example": "The sailor looked through the periscope.",
+        "exampleTr": "Denizci periskoptan baktı."
+      },
+      {
+        "word": "endoscope",
+        "parts": [
+          {
+            "text": "endo",
+            "type": "root",
+            "meaningTr": "içeri"
+          },
+          {
+            "text": "scope",
+            "type": "root",
+            "meaningTr": "bakma aracı"
+          }
+        ],
+        "meaningTr": "endoskop",
+        "hintTr": "Vücudun içine bakmayı sağlayan araç → endoskop.",
+        "example": "The doctor used an endoscope.",
+        "exampleTr": "Doktor endoskop kullandı."
+      },
+      {
+        "word": "kaleidoscope",
+        "parts": [
+          {
+            "text": "kaleido",
+            "type": "root",
+            "meaningTr": "güzel biçimler"
+          },
+          {
+            "text": "scope",
+            "type": "root",
+            "meaningTr": "bakma aracı"
+          }
+        ],
+        "meaningTr": "kaleydoskop",
+        "hintTr": "Güzel ve değişen biçimleri gösteren araç → kaleydoskop.",
+        "example": "She looked through a kaleidoscope.",
+        "exampleTr": "Kaleydoskoptan baktı."
+      },
+      {
+        "word": "stethoscope",
+        "parts": [
+          {
+            "text": "stetho",
+            "type": "root",
+            "meaningTr": "göğüs"
+          },
+          {
+            "text": "scope",
+            "type": "root",
+            "meaningTr": "inceleme aracı"
+          }
+        ],
+        "meaningTr": "stetoskop",
+        "hintTr": "Adı göğsü inceleme işlevinden gelir; görüntü yerine vücut seslerini dinletir.",
+        "example": "The doctor reached for her stethoscope.",
+        "exampleTr": "Doktor stetoskopuna uzandı."
+      },
+      {
+        "word": "horoscope",
+        "parts": [
+          {
+            "text": "horo",
+            "type": "root",
+            "meaningTr": "saat, zaman"
+          },
+          {
+            "text": "scope",
+            "type": "root",
+            "meaningTr": "bakma, inceleme"
+          }
+        ],
+        "meaningTr": "astrolojik yorum, burç yorumu",
+        "hintTr": "Doğum anını göz önüne alan astrolojik hesap veya yorum → burç yorumu.",
+        "example": "He never reads his horoscope.",
+        "exampleTr": "Burç yorumunu hiç okumaz."
+      }
+    ]
+  },
+  {
+    "id": "meter",
+    "root": "meter",
+    "origin": "Yunanca: metron",
+    "meaningTr": "ölçü, ölçme",
+    "words": [
+      {
+        "word": "barometer",
+        "parts": [
+          {
+            "text": "baro",
+            "type": "root",
+            "meaningTr": "ağırlık, basınç"
+          },
+          {
+            "text": "meter",
+            "type": "root",
+            "meaningTr": "ölçü aleti"
+          }
+        ],
+        "meaningTr": "barometre",
+        "hintTr": "Atmosfer basıncını ölçen alet → barometre.",
+        "example": "The barometer showed falling pressure.",
+        "exampleTr": "Barometre basıncın düştüğünü gösterdi."
+      },
+      {
+        "word": "speedometer",
+        "parts": [
+          {
+            "text": "speed",
+            "type": "root",
+            "meaningTr": "hız"
+          },
+          {
+            "text": "o",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "meter",
+            "type": "root",
+            "meaningTr": "ölçü aleti"
+          }
+        ],
+        "meaningTr": "hız göstergesi",
+        "hintTr": "Hızı ölçen alet → hız göstergesi.",
+        "example": "Check the speedometer.",
+        "exampleTr": "Hız göstergesine bak."
+      },
+      {
+        "word": "odometer",
+        "parts": [
+          {
+            "text": "odo",
+            "type": "root",
+            "meaningTr": "yol"
+          },
+          {
+            "text": "meter",
+            "type": "root",
+            "meaningTr": "ölçü aleti"
+          }
+        ],
+        "meaningTr": "mesafe sayacı",
+        "hintTr": "Gidilen yolu ölçen alet → kilometre sayacı.",
+        "example": "The odometer shows fifty thousand kilometers.",
+        "exampleTr": "Kilometre sayacı elli bin kilometre gösteriyor."
+      },
+      {
+        "word": "hygrometer",
+        "parts": [
+          {
+            "text": "hygro",
+            "type": "root",
+            "meaningTr": "nem"
+          },
+          {
+            "text": "meter",
+            "type": "root",
+            "meaningTr": "ölçü aleti"
+          }
+        ],
+        "meaningTr": "nemölçer, higrometre",
+        "hintTr": "Havanın nemini ölçen alet → higrometre.",
+        "example": "Use a hygrometer to measure humidity.",
+        "exampleTr": "Nemi ölçmek için higrometre kullan."
+      },
+      {
+        "word": "altimeter",
+        "parts": [
+          {
+            "text": "alt",
+            "type": "root",
+            "meaningTr": "içinde bulunulan yükseklik"
+          },
+          {
+            "text": "i",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "meter",
+            "type": "root",
+            "meaningTr": "ölçü aleti"
+          }
+        ],
+        "meaningTr": "irtifaölçer, altimetre",
+        "hintTr": "İrtifayı ölçen alet → altimetre.",
+        "example": "The pilot checked the altimeter.",
+        "exampleTr": "Pilot irtifaölçeri kontrol etti."
+      }
+    ]
+  },
+  {
+    "id": "ped",
+    "root": "ped",
+    "origin": "Latince: pes, pedis",
+    "meaningTr": "ayak",
+    "words": [
+      {
+        "word": "pedal",
+        "parts": [
+          {
+            "text": "ped",
+            "type": "root",
+            "meaningTr": "ayak"
+          },
+          {
+            "text": "al",
+            "type": "suffix",
+            "meaningTr": "ile ilgili"
+          }
+        ],
+        "meaningTr": "pedal",
+        "hintTr": "Ayakla kullanılan parça → pedal.",
+        "example": "Press the brake pedal gently.",
+        "exampleTr": "Fren pedalına hafifçe bas."
+      },
+      {
+        "word": "pedestrian",
+        "parts": [
+          {
+            "text": "ped",
+            "type": "root",
+            "meaningTr": "ayak"
+          },
+          {
+            "text": "estrian",
+            "type": "suffix",
+            "meaningTr": "yürüyen kişi"
+          }
+        ],
+        "meaningTr": "yaya",
+        "hintTr": "Ayakla ilerleyen kişi → yaya.",
+        "example": "A pedestrian crossed the street.",
+        "exampleTr": "Bir yaya karşıya geçti."
+      },
+      {
+        "word": "pedicure",
+        "parts": [
+          {
+            "text": "ped",
+            "type": "root",
+            "meaningTr": "ayak"
+          },
+          {
+            "text": "i",
+            "type": "root",
+            "meaningTr": "birleştirme ünlüsü"
+          },
+          {
+            "text": "cure",
+            "type": "root",
+            "meaningTr": "bakım"
+          }
+        ],
+        "meaningTr": "pedikür",
+        "hintTr": "Ayak ve ayak tırnağı bakımı → pedikür.",
+        "example": "She booked a pedicure.",
+        "exampleTr": "Pedikür için randevu aldı."
+      },
+      {
+        "word": "biped",
+        "parts": [
+          {
+            "text": "bi",
+            "type": "prefix",
+            "meaningTr": "iki"
+          },
+          {
+            "text": "ped",
+            "type": "root",
+            "meaningTr": "ayak"
+          }
+        ],
+        "meaningTr": "iki ayaklı canlı",
+        "hintTr": "İki ayak üzerinde yürüyen canlı → iki ayaklı.",
+        "example": "An ostrich is a biped.",
+        "exampleTr": "Devekuşu iki ayaklıdır."
+      },
+      {
+        "word": "centipede",
+        "parts": [
+          {
+            "text": "centi",
+            "type": "root",
+            "meaningTr": "yüz"
+          },
+          {
+            "text": "ped",
+            "type": "root",
+            "meaningTr": "ayak"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "çiyan",
+        "hintTr": "Adı “yüz ayak” fikrinden gelir; çiyanların ayak sayısı türe göre değişir.",
+        "example": "A centipede hid under the rock.",
+        "exampleTr": "Bir çiyan kayanın altına saklandı."
+      }
+    ]
+  },
+  {
+    "id": "manu",
+    "root": "manu",
+    "origin": "Latince: manus",
+    "meaningTr": "el",
+    "words": [
+      {
+        "word": "manual",
+        "parts": [
+          {
+            "text": "manu",
+            "type": "root",
+            "meaningTr": "el"
+          },
+          {
+            "text": "al",
+            "type": "suffix",
+            "meaningTr": "ile ilgili"
+          }
+        ],
+        "meaningTr": "elle yapılan, el yordamıyla çalışan",
+        "hintTr": "Elle ilgili → elle yapılan.",
+        "example": "This step requires manual work.",
+        "exampleTr": "Bu adım elle çalışmayı gerektiriyor."
+      },
+      {
+        "word": "manuscript",
+        "parts": [
+          {
+            "text": "manu",
+            "type": "root",
+            "meaningTr": "el"
+          },
+          {
+            "text": "script",
+            "type": "root",
+            "meaningTr": "yazılmış metin"
+          }
+        ],
+        "meaningTr": "el yazması, yayımlanmamış metin",
+        "hintTr": "El yazması anlamından yayıma hazırlanan dijital metne de geçmiş.",
+        "example": "The editor read the manuscript.",
+        "exampleTr": "Editör yayımlanmamış metni okudu."
+      },
+      {
+        "word": "manufacture",
+        "parts": [
+          {
+            "text": "manu",
+            "type": "root",
+            "meaningTr": "el"
+          },
+          {
+            "text": "fact",
+            "type": "root",
+            "meaningTr": "yapmak"
+          },
+          {
+            "text": "ure",
+            "type": "suffix",
+            "meaningTr": "eylem"
+          }
+        ],
+        "meaningTr": "üretmek, imal etmek",
+        "hintTr": "Eskiden elle yapmak; bugün makineli üretimi de kapsar.",
+        "example": "They manufacture bicycles.",
+        "exampleTr": "Bisiklet imal ediyorlar."
+      },
+      {
+        "word": "manumit",
+        "parts": [
+          {
+            "text": "manu",
+            "type": "root",
+            "meaningTr": "el"
+          },
+          {
+            "text": "mit",
+            "type": "root",
+            "meaningTr": "göndermek, salmak"
+          }
+        ],
+        "meaningTr": "köleleştirilmiş birini azat etmek",
+        "hintTr": "Kişiyi birinin hâkimiyetinden salıverme → tarihî bağlamda azat etmek.",
+        "example": "The law allowed owners to manumit enslaved people.",
+        "exampleTr": "Yasa, köleleştirilmiş kişilerin azat edilmesine izin veriyordu."
+      },
+      {
+        "word": "manumission",
+        "parts": [
+          {
+            "text": "manu",
+            "type": "root",
+            "meaningTr": "el"
+          },
+          {
+            "text": "mission",
+            "type": "root",
+            "meaningTr": "salıverme işlemi"
+          }
+        ],
+        "meaningTr": "azat etme",
+        "hintTr": "Manumit ile aynı Latin kökeninden; köleleştirilmiş birinin özgür bırakılması.",
+        "example": "The archive holds records of manumission.",
+        "exampleTr": "Arşivde azat işlemlerinin kayıtları var."
+      }
+    ]
+  },
+  {
+    "id": "form",
+    "root": "form",
+    "origin": "Latince: forma, formare",
+    "meaningTr": "biçim, biçim vermek",
+    "words": [
+      {
+        "word": "form",
+        "parts": [
+          {
+            "text": "form",
+            "type": "root",
+            "meaningTr": "biçim, biçim vermek"
+          }
+        ],
+        "meaningTr": "biçim, şekil",
+        "hintTr": "Görünüş veya düzen → biçim.",
+        "example": "Ice can take different forms.",
+        "exampleTr": "Buz farklı biçimler alabilir."
+      },
+      {
+        "word": "reform",
+        "parts": [
+          {
+            "text": "re",
+            "type": "prefix",
+            "meaningTr": "yeniden"
+          },
+          {
+            "text": "form",
+            "type": "root",
+            "meaningTr": "biçim, biçim vermek"
+          }
+        ],
+        "meaningTr": "düzeltmek, reform yapmak",
+        "hintTr": "Yeniden biçim vermek → bir sistemi iyileştirmek.",
+        "example": "They want to reform the system.",
+        "exampleTr": "Sistemde reform yapmak istiyorlar."
+      },
+      {
+        "word": "transform",
+        "parts": [
+          {
+            "text": "trans",
+            "type": "prefix",
+            "meaningTr": "başka bir duruma"
+          },
+          {
+            "text": "form",
+            "type": "root",
+            "meaningTr": "biçim, biçim vermek"
+          }
+        ],
+        "meaningTr": "dönüştürmek",
+        "hintTr": "Başka bir biçime sokmak → dönüştürmek.",
+        "example": "Heat can transform the material.",
+        "exampleTr": "Isı malzemeyi dönüştürebilir."
+      },
+      {
+        "word": "deform",
+        "parts": [
+          {
+            "text": "de",
+            "type": "prefix",
+            "meaningTr": "bozma"
+          },
+          {
+            "text": "form",
+            "type": "root",
+            "meaningTr": "biçim, biçim vermek"
+          }
+        ],
+        "meaningTr": "biçimini bozmak",
+        "hintTr": "Biçimi bozmak → deforme etmek.",
+        "example": "Too much heat can deform the plastic.",
+        "exampleTr": "Aşırı ısı plastiğin biçimini bozabilir."
+      },
+      {
+        "word": "conform",
+        "parts": [
+          {
+            "text": "con",
+            "type": "prefix",
+            "meaningTr": "birlikte, uygun"
+          },
+          {
+            "text": "form",
+            "type": "root",
+            "meaningTr": "biçim, biçim vermek"
+          }
+        ],
+        "meaningTr": "uymak",
+        "hintTr": "Aynı biçime gelmek → bir kurala veya beklentiye uymak.",
+        "example": "The building must conform to local rules.",
+        "exampleTr": "Bina yerel kurallara uymalı."
+      },
+      {
+        "word": "formation",
+        "parts": [
+          {
+            "text": "form",
+            "type": "root",
+            "meaningTr": "bi?im, bi?im vermek"
+          },
+          {
+            "text": "ation",
+            "type": "suffix",
+            "meaningTr": "s?re? veya sonu?"
+          }
+        ],
+        "meaningTr": "olu?um",
+        "hintTr": "Bi?im kazanma s?reci veya bi?im kazanm?? yap? ? olu?um.",
+        "example": "We watched the formation of ice on the lake.",
+        "exampleTr": "G?l?n ?zerinde buz olu?umunu izledik."
+      }
+    ]
+  },
+  {
+    "id": "duc-duct",
+    "root": "duc / duct",
+    "origin": "Latince: ducere, ductus",
+    "meaningTr": "götürmek, yönlendirmek",
+    "words": [
+      {
+        "word": "conduct",
+        "parts": [
+          {
+            "text": "con",
+            "type": "prefix",
+            "meaningTr": "birlikte"
+          },
+          {
+            "text": "duct",
+            "type": "root",
+            "meaningTr": "götürmek, yönlendirmek"
+          }
+        ],
+        "meaningTr": "yönetmek, yürütmek",
+        "hintTr": "Birlikte yönlendirmek → bir işi yürütmek.",
+        "example": "They will conduct a survey.",
+        "exampleTr": "Bir anket yürütecekler."
+      },
+      {
+        "word": "introduce",
+        "parts": [
+          {
+            "text": "intro",
+            "type": "prefix",
+            "meaningTr": "içeri, ortaya"
+          },
+          {
+            "text": "duc",
+            "type": "root",
+            "meaningTr": "götürmek, yönlendirmek"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "tanıtmak",
+        "hintTr": "İçeri veya ortaya getirmek → biriyle tanıştırmak ya da bir şeyi tanıtmak.",
+        "example": "Let me introduce my colleague.",
+        "exampleTr": "Meslektaşımı tanıtayım."
+      },
+      {
+        "word": "deduct",
+        "parts": [
+          {
+            "text": "de",
+            "type": "prefix",
+            "meaningTr": "aşağı, uzaklaştırma"
+          },
+          {
+            "text": "duct",
+            "type": "root",
+            "meaningTr": "götürmek, yönlendirmek"
+          }
+        ],
+        "meaningTr": "düşmek, kesmek",
+        "hintTr": "Bir miktarı alıp götürmek → toplamdan kesmek.",
+        "example": "Deduct the fee from the total.",
+        "exampleTr": "Ücreti toplamdan düş."
+      },
+      {
+        "word": "induce",
+        "parts": [
+          {
+            "text": "in",
+            "type": "prefix",
+            "meaningTr": "içeri"
+          },
+          {
+            "text": "duc",
+            "type": "root",
+            "meaningTr": "götürmek, yönlendirmek"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "yol açmak, tetiklemek",
+        "hintTr": "Bir sonuca doğru yöneltmek → o sonucu tetiklemek.",
+        "example": "The drug can induce sleep.",
+        "exampleTr": "İlaç uykuya yol açabilir."
+      },
+      {
+        "word": "deduce",
+        "parts": [
+          {
+            "text": "de",
+            "type": "prefix",
+            "meaningTr": "aşağı, bir kaynaktan"
+          },
+          {
+            "text": "duc",
+            "type": "root",
+            "meaningTr": "götürmek, yönlendirmek"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "çıkarım yapmak",
+        "hintTr": "Verilen öncüllerden bir sonuç çıkarmak → mantıksal çıkarım yapmak.",
+        "example": "What can we deduce from the evidence?",
+        "exampleTr": "Kanıtlardan ne çıkarabiliriz?"
+      }
+    ]
+  },
+  {
+    "id": "rupt",
+    "root": "rupt",
+    "origin": "Latince: rumpere, ruptus",
+    "meaningTr": "kırmak, koparmak",
+    "words": [
+      {
+        "word": "interrupt",
+        "parts": [
+          {
+            "text": "inter",
+            "type": "prefix",
+            "meaningTr": "araya"
+          },
+          {
+            "text": "rupt",
+            "type": "root",
+            "meaningTr": "kırmak, koparmak"
+          }
+        ],
+        "meaningTr": "sözünü kesmek, kesintiye uğratmak",
+        "hintTr": "Araya girerek akışı kırmak → kesintiye uğratmak.",
+        "example": "Please do not interrupt her.",
+        "exampleTr": "Lütfen sözünü kesme."
+      },
+      {
+        "word": "disrupt",
+        "parts": [
+          {
+            "text": "dis",
+            "type": "prefix",
+            "meaningTr": "ayırma, dağıtma"
+          },
+          {
+            "text": "rupt",
+            "type": "root",
+            "meaningTr": "kırmak, koparmak"
+          }
+        ],
+        "meaningTr": "aksatmak, bozmak",
+        "hintTr": "Düzeni kırıp dağıtmak → işleyişi bozmak.",
+        "example": "Heavy rain can disrupt traffic.",
+        "exampleTr": "Şiddetli yağmur trafiği aksatabilir."
+      },
+      {
+        "word": "erupt",
+        "parts": [
+          {
+            "text": "e",
+            "type": "prefix",
+            "meaningTr": "dışarı"
+          },
+          {
+            "text": "rupt",
+            "type": "root",
+            "meaningTr": "kırmak, koparmak"
+          }
+        ],
+        "meaningTr": "patlamak, püskürmek",
+        "hintTr": "Kırılıp dışarı çıkmak → püskürmek.",
+        "example": "The volcano could erupt again.",
+        "exampleTr": "Yanardağ tekrar püskürebilir."
+      },
+      {
+        "word": "corrupt",
+        "parts": [
+          {
+            "text": "cor",
+            "type": "prefix",
+            "meaningTr": "pekiştirme"
+          },
+          {
+            "text": "rupt",
+            "type": "root",
+            "meaningTr": "kırmak, koparmak"
+          }
+        ],
+        "meaningTr": "yozlaştırmak, bozmak",
+        "hintTr": "İyice bozma fikri → ahlaken yozlaştırmak veya veriyi bozmak.",
+        "example": "Power can corrupt leaders.",
+        "exampleTr": "İktidar liderleri yozlaştırabilir."
+      },
+      {
+        "word": "rupture",
+        "parts": [
+          {
+            "text": "rupt",
+            "type": "root",
+            "meaningTr": "kırmak, koparmak"
+          },
+          {
+            "text": "ure",
+            "type": "suffix",
+            "meaningTr": "olay, sonuç"
+          }
+        ],
+        "meaningTr": "yırtılma, kopma",
+        "hintTr": "Kırılma veya kopma olayı → yırtılma.",
+        "example": "The scan showed a tendon rupture.",
+        "exampleTr": "Görüntülemede tendon kopması görüldü."
+      }
+    ]
+  },
+  {
+    "id": "sen",
+    "root": "sen",
+    "origin": "Latince: senex, senior",
+    "meaningTr": "yaşlı, yaşça büyük",
+    "words": [
+      {
+        "word": "senior",
+        "parts": [
+          {
+            "text": "sen",
+            "type": "root",
+            "meaningTr": "yaşlı, yaşça büyük"
+          },
+          {
+            "text": "ior",
+            "type": "suffix",
+            "meaningTr": "daha, karşılaştırma"
+          }
+        ],
+        "meaningTr": "kıdemli, yaşça büyük",
+        "hintTr": "Yaşça büyük olma fikri, işteki kıdemi de ifade eder.",
+        "example": "She is a senior engineer.",
+        "exampleTr": "Kıdemli bir mühendis."
+      },
+      {
+        "word": "senate",
+        "parts": [
+          {
+            "text": "sen",
+            "type": "root",
+            "meaningTr": "yaşlı, yaşça büyük"
+          },
+          {
+            "text": "ate",
+            "type": "suffix",
+            "meaningTr": "kurul"
+          }
+        ],
+        "meaningTr": "senato",
+        "hintTr": "Yaşlılar kurulundan gelen ad, bugün bazı yasama veya üniversite kurulları için kullanılır.",
+        "example": "The senate passed the bill.",
+        "exampleTr": "Senato yasa tasarısını kabul etti."
+      },
+      {
+        "word": "senile",
+        "parts": [
+          {
+            "text": "sen",
+            "type": "root",
+            "meaningTr": "yaşlı, yaşça büyük"
+          },
+          {
+            "text": "il",
+            "type": "suffix",
+            "meaningTr": "ile ilgili"
+          },
+          {
+            "text": "e",
+            "type": "suffix",
+            "meaningTr": "sözcük sonu"
+          }
+        ],
+        "meaningTr": "ileri yaşa bağlı, bunamış",
+        "hintTr": "Yaşlılıkla ilgili anlamından zihinsel yetiler için de kullanılmıştır; kişiler için kaba duyulabilir.",
+        "example": "The old report uses the term ‘senile’.",
+        "exampleTr": "Eski raporda ‘bunamış’ terimi kullanılıyor."
+      },
+      {
+        "word": "senescence",
+        "parts": [
+          {
+            "text": "sen",
+            "type": "root",
+            "meaningTr": "yaşlı, yaşça büyük"
+          },
+          {
+            "text": "esc",
+            "type": "suffix",
+            "meaningTr": "olmaya başlamak"
+          },
+          {
+            "text": "ence",
+            "type": "suffix",
+            "meaningTr": "süreç"
+          }
+        ],
+        "meaningTr": "yaşlanma süreci",
+        "hintTr": "Yaşlanmaya başlama → biyolojide hücre veya organizmanın yaşlanma süreci.",
+        "example": "The team studies cellular senescence.",
+        "exampleTr": "Ekip hücresel yaşlanmayı inceliyor."
+      },
+      {
+        "word": "seniority",
+        "parts": [
+          {
+            "text": "sen",
+            "type": "root",
+            "meaningTr": "yaşlı, yaşça büyük"
+          },
+          {
+            "text": "ior",
+            "type": "suffix",
+            "meaningTr": "daha, kar??la?t?rma"
+          },
+          {
+            "text": "ity",
+            "type": "suffix",
+            "meaningTr": "durum, stat?"
+          }
+        ],
+        "meaningTr": "kıdem",
+        "hintTr": "Yaşça büyük olma fikrinden görevdeki hizmet süresi veya önceliğe geçmiş.",
+        "example": "Promotion depends partly on seniority.",
+        "exampleTr": "Terfi kısmen kıdeme bağlı."
+      }
+    ]
+  }
+]
